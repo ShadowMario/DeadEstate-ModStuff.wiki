@@ -3,6 +3,33 @@ All Data here can be found inside `gm_GlobalScript_scrWeapons` Script on Underta
 **Last Updated for: v1.5.2**
 
 _____________
+# createWeapon function
+`createWeapon(number, name, description, objectId, weaponType, witchDescription, mommyDescription, price)`
+1. **number:** Internal ID the game uses for the weapons list array.
+2. **name:** Self explanatory
+3. **description:** Description shown when the weapon is on the ground and you get close/hover your mouse over
+4. **objectId:** Game Object ID of the weapon
+5. **weaponType:** Check "Weapon Types" section
+6. **witchDescription:** Cordelia talking about the weapon on the gun shop
+7. **mommyDescription:** Roselia talking about the weapon on the gun shop, not used if your weapon is not a Magic Staff
+8. **price:** Shop price
+
+_____________
+# Weapon Types
+* **Handgun:** (0 << 0)
+* **Machine Gun:** (1 << 0)
+* **Shotgun:** (2 << 0)
+* **Grenade Launcher:** (3 << 0)
+* **Throwable:** (4 << 0)
+* **Cannon:** (5 << 0)
+* **Special:** (6 << 0)
+* **No Drop Chance:** (7 << 0)
+* **Melee:** (8 << 0)
+* **Magic Staff:** (9 << 0)
+* **Quacks:** (10 << 0)
+* **Gauntlet:** (11 << 0)
+
+_____________
 # Weapon List
 ### Handgun
 * **Internal ID:** 0
@@ -716,30 +743,3 @@ _____________
 * **Object ID:** 930
 * **Weapon Type:** Special
 * **Price:** 400
-
-_____________
-# Weapon Types
-* **Handgun:** (0 << 0) on UndertaleModTool
-* **Machine Gun:** (1 << 0) on UndertaleModTool
-* **Shotgun:** (2 << 0) on UndertaleModTool
-* **Grenade Launcher:** (3 << 0) on UndertaleModTool
-* **Throwable:** (4 << 0) on UndertaleModTool
-* **Cannon:** (5 << 0) on UndertaleModTool
-* **Special:** (6 << 0) on UndertaleModTool
-* **No Drop Chance:** (7 << 0) on UndertaleModTool
-* **Melee:** (8 << 0) on UndertaleModTool
-* **Magic Staff:** (9 << 0) on UndertaleModTool
-* **Quacks:** (10 << 0) on UndertaleModTool
-* **Gauntlet:** (11 << 0) on UndertaleModTool
-
-_____________
-# createWeapon function
-`createWeapon(number, name, description, objectId, weaponType, witchDescription, mommyDescription, price)`
-1. **number:** Internal ID the game uses for the weapons list array.
-2. **name:** Self explanatory
-3. **description:** Description shown when the weapon is on the ground and you get close/hover your mouse over
-4. **objectId:** Game Object ID of the weapon
-5. **weaponType:** Check "Weapon Types" section
-6. **witchDescription:** Cordelia talking about the weapon on the gun shop
-7. **mommyDescription:** Roselia talking about the weapon on the gun shop, not used if your weapon is not a Magic Staff
-8. **price:** Shop price
