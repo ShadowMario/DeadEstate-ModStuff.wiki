@@ -1,3 +1,4 @@
-Welcome to Shadow Mario's Dead Estate Modding wiki!
+## Welcome to the Unofficial Dead Estate Modding wiki!
 
-**Last updated to version 1.5.2 of the game**
+Pages are still being constructed, but for now, you can already access a few:
+* [List of Weapon IDs, their Object IDs, Type, Names and Shop Price](https://github.com/ShadowMario/DeadEstate-ModStuff/wiki/Weapons-Data)
