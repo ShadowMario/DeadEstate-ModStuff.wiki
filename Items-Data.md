@@ -14,6 +14,7 @@ _____________
 7. **unknown2:** Unknown Character Description from a Shop, presumably the Cultist, based on the grumpy/indifferent tone on the dialogue, copies `witchDescription` if you set it to an empty string: ""
 8. **price:** Shop price, use `100` for "Low", `200` for "Mid", `300` for "High" and `500` for "Insane", other values don't get properly tagged, so it's recommended that you use only the numbers listed. Using `10000` or anything higher will prevent the item from being sellable.
 
+**TO DO: Document Arguments 6 and 7 if they are actually used.**
 _____________
 # Items List
 ### Lighter
@@ -1165,5 +1166,3 @@ _____________
 * **Internal ID:** (229 << 0)
 * **Texture ID:** 229
 * **Price:** 200
-
-**TO DO: Document Arguments 6 and 7 if they are actually used.**
