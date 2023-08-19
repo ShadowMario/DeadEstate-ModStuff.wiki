@@ -4,7 +4,7 @@ This page is a WIP, it's not complete
 **For the model:**
 * [MagicaVoxel](https://github.com/ephtracy/ephtracy.github.io/releases/download/0.99.7/MagicaVoxel-0.99.7.1-win64.zip)
 * [vox2png]() - Download the .zip file and extract it somewhere
-* [MinGW](https://cdn.discordapp.com/attachments/947348560381345812/1142539875594289242/mingw-get-setup.exe) or any other GCC Compiler
+* [Codeblocks](https://www.fosshub.com/Code-Blocks.html?dwl=codeblocks-20.03mingw-setup.exe) (Download "including compiler") or any other GCC Compiler
 
 # Understanding how the model works
 There is no model, that's right, you've been fooled all this time, it's just a bunch of sprites stacked on top of each other!
