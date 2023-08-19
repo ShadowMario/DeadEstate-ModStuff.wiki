@@ -4,7 +4,7 @@ All Data here can be found inside `gm_GlobalScript_scrItems` Script on Undertale
 
 _____________
 # createItem function
-`createItem(number, name, description, objectId, weaponType, witchDescription, mommyDescription, unknown1, unknown2, price)`
+`createItem(number, name, description, witchDescription, mommyDescription, unknown1, unknown2, price)`
 1. **number:** Internal ID the game uses for the items list, it must be written with a bitshift operator, as for example: `(3 << 0)` would be item 3.
 2. **name:** Self explanatory
 3. **description:** Description shown when the item is on the ground and you get close/hover your mouse over
