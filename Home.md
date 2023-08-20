@@ -4,8 +4,8 @@ Pages are still being constructed, but for now, you can already access a few:
 
 Tutorials:
 * [Custom Weapons](https://github.com/ShadowMario/DeadEstate-ModStuff/wiki/Creating-a-Weapon)
-* (TO BE ADDED)
-* (TO BE ADDED)
+* Custom Items
+* New Costumes
 
 Documentations:
 * [List of Weapon IDs, their Object IDs, Type, Names and Shop Price, details of `createWeapon` function](https://github.com/ShadowMario/DeadEstate-ModStuff/wiki/Weapons-Data)
