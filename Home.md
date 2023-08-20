@@ -3,7 +3,7 @@
 Pages are still being constructed, but for now, you can already access a few:
 
 Tutorials:
-* (TO BE ADDED)
+* [Creating a Weapon](https://github.com/ShadowMario/DeadEstate-ModStuff/wiki/Creating-a-Weapon)
 * (TO BE ADDED)
 * (TO BE ADDED)
 
