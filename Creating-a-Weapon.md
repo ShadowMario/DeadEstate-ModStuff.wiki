@@ -6,7 +6,7 @@ This page is a WIP, it's not complete
 * [vox2png]() - Download the .zip file and extract it somewhere
 * [Codeblocks](https://www.fosshub.com/Code-Blocks.html?dwl=codeblocks-20.03mingw-setup.exe) (Download "including compiler") or any other GCC Compiler
 
-# Understanding how the model works
+# Understanding how the weapon model works
 There is no model, that's right, you've been fooled all this time, it's just a bunch of sprites stacked on top of each other!
 
 For example, if you open **oChunksArm**, you will see that there's only around 10 sprites inside it.
