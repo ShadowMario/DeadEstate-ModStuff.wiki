@@ -21,7 +21,7 @@ But if you stack and tilt them, you will see that it looks vaguely similar to ho
 
 The game loads the sprites and turn them into cubes, then stack them on top of each other, they're not loaded as an actual 3D model, but get turned into one in-game!
 
-Thankfully, you won't need to know much about what I just told you, I just thought it would be cool to explain it, with **MagicaVoxel**, **Vox2Png** and my Script, it will all of the model import job for you!
+Thankfully, you won't need to know much about what I just told you, I just thought it would be cool to explain it, with **MagicaVoxel**, **Vox2Png** and my Script, it will do all of the model import job for you!
 
 ____________
 # Importing the Model
