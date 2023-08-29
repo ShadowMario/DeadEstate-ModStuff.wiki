@@ -59,10 +59,15 @@ ____________
 I highly suggest you to copy-and-paste code from other weapons and THEN edit it.
 
 ____________
-# Testing it in-game
+# In-Game Testing
 
 The easiest way I could find to test a Weapon so far, is to simply change Jeff's default weapon with all curses disabled.
 
 Open Code `gml_Object_trucker_PreCreate_0`, then just change `defaultGun` value to whatever is your Weapon's Game Object name, UndertaleModTool will automatically change to its ID.
 
 ![image](https://github.com/ShadowMario/DeadEstate-ModStuff/assets/44785097/8400caf9-2794-4ea1-8d54-d51de1ea66b8)
+
+____________
+# "My Weapon is weirdly offset!"
+
+There's not much to do about this other than increasing canvas size on MagicaVoxel (Adding empty space to your model)
