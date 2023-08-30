@@ -67,6 +67,10 @@ Open Code `gml_Object_trucker_PreCreate_0`, then just change `defaultGun` value 
 
 ![image](https://github.com/ShadowMario/DeadEstate-ModStuff/assets/44785097/8400caf9-2794-4ea1-8d54-d51de1ea66b8)
 
+This is how my model looks in-game by the way!
+
+![image](https://github.com/ShadowMario/DeadEstate-ModStuff/assets/44785097/d04d750d-82db-4b1b-9c37-c433a1208d86)
+
 ____________
 # "My Weapon is weirdly offset!"
 
