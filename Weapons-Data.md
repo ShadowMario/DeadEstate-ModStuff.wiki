@@ -19,9 +19,9 @@ _____________
 * **Handgun:** (0 << 0)
 * **Machine Gun:** (1 << 0)
 * **Shotgun:** (2 << 0)
-* **Grenade Launcher:** (3 << 0)
+* **Explosive:** (3 << 0)
 * **Throwable:** (4 << 0)
-* **Cannon:** (5 << 0)
+* **Heavy Weapon:** (5 << 0)
 * **Special:** (6 << 0)
 * **No Drop Chance:** (7 << 0)
 * **Melee:** (8 << 0)
@@ -88,25 +88,25 @@ _____________
 ### Grenade Launcher
 * **Internal ID:** 9
 * **Object ID:** 918
-* **Weapon Type:** Grenade Launcher
+* **Weapon Type:** Explosive
 * **Price:** 180
 
 ### Flame Launcher
 * **Internal ID:** 10
 * **Object ID:** 47
-* **Weapon Type:** Grenade Launcher
+* **Weapon Type:** Explosive
 * **Price:** 180
 
 ### Auto-Grenade Launcher
 * **Internal ID:** 11
 * **Object ID:** 113
-* **Weapon Type:** Grenade Launcher
+* **Weapon Type:** Explosive
 * **Price:** 100
 
 ### Big Grenade Launcher
 * **Internal ID:** 12
 * **Object ID:** 758
-* **Weapon Type:** Grenade Launcher
+* **Weapon Type:** Explosive
 * **Price:** 250
 
 ### Super Machine Gun
@@ -190,13 +190,13 @@ _____________
 ### Cannon
 * **Internal ID:** 26
 * **Object ID:** 579
-* **Weapon Type:** Cannon
+* **Weapon Type:** Heavy Weapon
 * **Price:** 180
 
 ### Flame Cannon
 * **Internal ID:** 27
 * **Object ID:** 896
-* **Weapon Type:** Cannon
+* **Weapon Type:** Heavy Weapon
 * **Price:** 250
 
 ### Meat Shooter
@@ -286,13 +286,13 @@ _____________
 ### Crossbow
 * **Internal ID:** 42
 * **Object ID:** 98
-* **Weapon Type:** Cannon
+* **Weapon Type:** Heavy Weapon
 * **Price:** 250
 
 ### Triple Crossbow
 * **Internal ID:** 43
 * **Object ID:** 580
-* **Weapon Type:** Cannon
+* **Weapon Type:** Heavy Weapon
 * **Price:** 400
 
 ### Super Flamethrower
@@ -376,7 +376,7 @@ _____________
 ### Sniper Rifle
 * **Internal ID:** 57
 * **Object ID:** 967
-* **Weapon Type:** Cannon
+* **Weapon Type:** Heavy Weapon
 * **Price:** 400
 
 ### Pogo Stick
@@ -496,12 +496,12 @@ _____________
 ### Mini Bazooka
 * **Internal ID:** 77
 * **Object ID:** 421
-* **Weapon Type:** Grenade Launcher
+* **Weapon Type:** Explosive
 * **Price:** 400
 
 ### Laser Cannon
 * **Internal ID:** 78
-* **Weapon Type:** Cannon
+* **Weapon Type:** Heavy Weapon
 * **Price:** 400
 
 ### Poison Apple
@@ -513,7 +513,7 @@ _____________
 ### Nuclear Crossbow
 * **Internal ID:** 80
 * **Object ID:** 74
-* **Weapon Type:** Cannon
+* **Weapon Type:** Heavy Weapon
 * **Price:** 400
 
 ### Syringe Gun
@@ -531,7 +531,7 @@ _____________
 ### Sex Gun
 * **Internal ID:** 83
 * **Object ID:** 690
-* **Weapon Type:** Cannon
+* **Weapon Type:** Heavy Weapon
 * **Price:** 400
 
 ### Thumbtacks
@@ -561,19 +561,19 @@ _____________
 ### Shell Cannon
 * **Internal ID:** 88
 * **Object ID:** 923
-* **Weapon Type:** Cannon
+* **Weapon Type:** Heavy Weapon
 * **Price:** 250
 
 ### Fireshell Cannon
 * **Internal ID:** 89
 * **Object ID:** 612
-* **Weapon Type:** Cannon
+* **Weapon Type:** Heavy Weapon
 * **Price:** 250
 
 ### Bullet Bomber
 * **Internal ID:** 90
 * **Object ID:** 462
-* **Weapon Type:** Grenade Launcher
+* **Weapon Type:** Explosive
 * **Price:** 180
 
 ### Chest Scaffolding
@@ -603,7 +603,7 @@ _____________
 ### Eliminator
 * **Internal ID:** 95
 * **Object ID:** 175
-* **Weapon Type:** Cannon
+* **Weapon Type:** Heavy Weapon
 * **Price:** 250
 
 ### Giga Drill
@@ -657,13 +657,13 @@ _____________
 ### Rad Sex Gun
 * **Internal ID:** 104
 * **Object ID:** 998
-* **Weapon Type:** Cannon
+* **Weapon Type:** Heavy Weapon
 * **Price:** 400
 
 ### Flame Minigun
 * **Internal ID:** 105
 * **Object ID:** 518
-* **Weapon Type:** Cannon
+* **Weapon Type:** Heavy Weapon
 * **Price:** 400
 
 ### Wind Staff
@@ -681,31 +681,31 @@ _____________
 ### Sticky Bombs
 * **Internal ID:** 108
 * **Object ID:** 358
-* **Weapon Type:** Grenade Launcher
+* **Weapon Type:** Explosive
 * **Price:** 250
 
 ### Hand Grenades
 * **Internal ID:** 109
 * **Object ID:** 434
-* **Weapon Type:** Grenade Launcher
+* **Weapon Type:** Explosive
 * **Price:** 100
 
 ### Potato Masher
 * **Internal ID:** 110
 * **Object ID:** 902
-* **Weapon Type:** Grenade Launcher
+* **Weapon Type:** Explosive
 * **Price:** 180
 
 ### Triple Bazooka
 * **Internal ID:** 111
 * **Object ID:** 801
-* **Weapon Type:** Grenade Launcher
+* **Weapon Type:** Explosive
 * **Price:** 400
 
 ### Assault Bazooka
 * **Internal ID:** 112
 * **Object ID:** 655
-* **Weapon Type:** Grenade Launcher
+* **Weapon Type:** Explosive
 * **Price:** 400
 
 ### Bomb Gauntlet
