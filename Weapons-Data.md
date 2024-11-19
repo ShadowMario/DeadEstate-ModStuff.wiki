@@ -4,11 +4,11 @@ All Data here can be found inside `gm_GlobalScript_scrWeapons` Script on Underta
 
 _____________
 # createWeapon function
-`createWeapon(number, name, description, objectId, weaponType, witchDescription, mommyDescription, price)`
+`createWeapon(number, name, description, weaponObject, weaponType, witchDescription, mommyDescription, price)`
 1. **number:** Internal ID the game uses for the weapons list array.
 2. **name:** Self explanatory
 3. **description:** Description shown when the weapon is on the ground and you get close/hover your mouse over
-4. **objectId:** Game Object ID of the weapon
+4. **weaponObject:** Game Object name of the weapon
 5. **weaponType:** Check "Weapon Types" section
 6. **witchDescription:** Cordelia talking about the weapon on the gun shop
 7. **mommyDescription:** Roselia talking about the weapon on the gun shop, not used if your weapon is not a Magic Staff
