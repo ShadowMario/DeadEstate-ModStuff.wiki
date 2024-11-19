@@ -1,11 +1,11 @@
 All Data here can be found inside `gm_GlobalScript_scrItems` Script on UndertaleModTool
 
-**Last Updated for: v1.5.2**
+**Last Updated for: v1.7.5**
 
 _____________
 # createItem function
 `createItem(number, name, description, witchDescription, mommyDescription, unknown1, unknown2, price)`
-1. **number:** Internal ID the game uses for the items list, it must be written with a bitshift operator, as for example: `(3 << 0)` would be item 3.
+1. **number:** Internal ID the game uses for the items list, it is an Enumerator.
 2. **name:** Self explanatory
 3. **description:** Description shown when the item is on the ground and you get close/hover your mouse over
 4. **witchDescription:** Description from Cordelia's Shop
@@ -18,1151 +18,1201 @@ _____________
 _____________
 # Items List
 ### Lighter
-* **Internal ID:** (0 << 0)
-* **Texture ID:** 0
+* **Internal/Texture ID:** 0
 * **Price:** 200
 
 ### Eyedrops
-* **Internal ID:** (1 << 0)
-* **Texture ID:** 1
+* **Internal/Texture ID:** 1
 * **Price:** 100
 
 ### Taser
-* **Internal ID:** (2 << 0)
-* **Texture ID:** 2
+* **Internal/Texture ID:** 2
 * **Price:** 200
 
 ### Vampire Charm
-* **Internal ID:** (3 << 0)
-* **Texture ID:** 3
+* **Internal/Texture ID:** 3
 * **Price:** 300
 
 ### Smashed Pumpkin
-* **Internal ID:** (4 << 0)
-* **Texture ID:** 4
+* **Internal/Texture ID:** 4
 * **Price:** 500
 
 ### Stomping Boots
-* **Internal ID:** (5 << 0)
-* **Texture ID:** 5
+* **Internal/Texture ID:** 5
 * **Price:** 200
 
 ### Fear Itself
-* **Internal ID:** (6 << 0)
-* **Texture ID:** 6
+* **Internal/Texture ID:** 6
 * **Price:** 300
 
 ### Red Candle
-* **Internal ID:** (7 << 0)
-* **Texture ID:** 7
+* **Internal/Texture ID:** 7
 * **Price:** 100
 
 ### Garlic Necklace
-* **Internal ID:** (8 << 0)
-* **Texture ID:** 8
+* **Internal/Texture ID:** 8
 * **Price:** 100
 
 ### Candy Bag
-* **Internal ID:** (9 << 0)
-* **Texture ID:** 9
+* **Internal/Texture ID:** 9
 * **Price:** 300
 
 ### Map
-* **Internal ID:** (10 << 0)
-* **Texture ID:** 10
-* **Price:** 200
+* **Internal/Texture ID:** 10
+* **Price:** 100
 
 ### Choco Bar
-* **Internal ID:** (11 << 0)
-* **Texture ID:** 11
+* **Internal/Texture ID:** 11
 * **Price:** 200
 
 ### Block of Ice
-* **Internal ID:** (12 << 0)
-* **Texture ID:** 12
+* **Internal/Texture ID:** 12
 * **Price:** 200
 
 ### Bonker
-* **Internal ID:** (13 << 0)
-* **Texture ID:** 13
+* **Internal/Texture ID:** 13
 * **Price:** 100
 
 ### Gold Herb
-* **Internal ID:** (14 << 0)
-* **Texture ID:** 14
+* **Internal/Texture ID:** 14
 * **Price:** 300
 
 ### Evil's Bane
-* **Internal ID:** (15 << 0)
-* **Texture ID:** 15
+* **Internal/Texture ID:** 15
 * **Price:** 500
 
 ### Blood Vial
-* **Internal ID:** (16 << 0)
-* **Texture ID:** 16
+* **Internal/Texture ID:** 16
 * **Price:** 100
 
 ### Strange Fruit
-* **Internal ID:** (17 << 0)
-* **Texture ID:** 17
+* **Internal/Texture ID:** 17
 * **Price:** 300
 
 ### Cursed Crown
-* **Internal ID:** (18 << 0)
-* **Texture ID:** 18
+* **Internal/Texture ID:** 18
 * **Price:** 500
 
 ### Spirit Jar
-* **Internal ID:** (19 << 0)
-* **Texture ID:** 19
+* **Internal/Texture ID:** 19
 * **Price:** 500
 
 ### Duane Burger
-* **Internal ID:** (20 << 0)
-* **Texture ID:** 20
+* **Internal/Texture ID:** 20
 * **Price:** 200
 
 ### Super Shells
-* **Internal ID:** (21 << 0)
-* **Texture ID:** 21
+* **Internal/Texture ID:** 21
 * **Price:** 200
 
 ### Special Rounds
-* **Internal ID:** (22 << 0)
-* **Texture ID:** 22
+* **Internal/Texture ID:** 22
 * **Price:** 200
 
 ### Gunpowder
-* **Internal ID:** (23 << 0)
-* **Texture ID:** 23
+* **Internal/Texture ID:** 23
 * **Price:** 100
 
 ### Spiked Bracelet
-* **Internal ID:** (24 << 0)
-* **Texture ID:** 24
+* **Internal/Texture ID:** 24
 * **Price:** 300
 
 ### Demon Lung
-* **Internal ID:** (25 << 0)
-* **Texture ID:** 25
+* **Internal/Texture ID:** 25
 * **Price:** 300
 
 ### Silver Pendant
-* **Internal ID:** (26 << 0)
-* **Texture ID:** 26
+* **Internal/Texture ID:** 26
 * **Price:** 200
 
 ### Polisher
-* **Internal ID:** (27 << 0)
-* **Texture ID:** 27
+* **Internal/Texture ID:** 27
 * **Price:** 100
 
 ### Tankmen Doll
-* **Internal ID:** (28 << 0)
-* **Texture ID:** 28
+* **Internal/Texture ID:** 28
 * **Price:** 500
 
 ### Liquid Luck
-* **Internal ID:** (29 << 0)
-* **Texture ID:** 29
+* **Internal/Texture ID:** 29
 * **Price:** 500
 
 ### Ball 'n' Chain
-* **Internal ID:** (30 << 0)
-* **Texture ID:** 30
+* **Internal/Texture ID:** 30
 * **Price:** 100
 
 ### Dynamite Stick
-* **Internal ID:** (31 << 0)
-* **Texture ID:** 31
+* **Internal/Texture ID:** 31
 * **Price:** 300
 
 ### Beating Bomb
-* **Internal ID:** (32 << 0)
-* **Texture ID:** 32
+* **Internal/Texture ID:** 32
 * **Price:** 200
 
 ### Heartworm
-* **Internal ID:** (33 << 0)
-* **Texture ID:** 33
+* **Internal/Texture ID:** 33
 * **Price:** 200
 
 ### Friends 'til the End
-* **Internal ID:** (34 << 0)
-* **Texture ID:** 34
+* **Internal/Texture ID:** 34
 * **Price:** 200
 
 ### Diet Pills
-* **Internal ID:** (35 << 0)
-* **Texture ID:** 35
+* **Internal/Texture ID:** 35
 * **Price:** 200
 
 ### Soap Bar
-* **Internal ID:** (36 << 0)
-* **Texture ID:** 36
+* **Internal/Texture ID:** 36
 * **Price:** 100
 
 ### Ghost Bullet
-* **Internal ID:** (37 << 0)
-* **Texture ID:** 37
+* **Internal/Texture ID:** 37
 * **Price:** 500
 
 ### Super Shroom
-* **Internal ID:** (38 << 0)
-* **Texture ID:** 38
+* **Internal/Texture ID:** 38
 * **Price:** 300
 
 ### Double Slurp Cup
-* **Internal ID:** (39 << 0)
-* **Texture ID:** 39
+* **Internal/Texture ID:** 39
 * **Price:** 100
 
 ### Ancient Tome
-* **Internal ID:** (40 << 0)
-* **Texture ID:** 40
+* **Internal/Texture ID:** 40
 * **Price:** 300
 
 ### Gemini
-* **Internal ID:** (41 << 0)
-* **Texture ID:** 41
+* **Internal/Texture ID:** 41
 * **Price:** 200
 
 ### Gold Ring
-* **Internal ID:** (42 << 0)
-* **Texture ID:** 42
+* **Internal/Texture ID:** 42
 * **Price:** 200
 
 ### The First Dime
-* **Internal ID:** (43 << 0)
-* **Texture ID:** 43
+* **Internal/Texture ID:** 43
 * **Price:** 100
 
 ### Half Heart Locket
-* **Internal ID:** (44 << 0)
-* **Texture ID:** 44
+* **Internal/Texture ID:** 44
 * **Price:** 300
 
 ### Sledgehammer
-* **Internal ID:** (45 << 0)
-* **Texture ID:** 45
+* **Internal/Texture ID:** 45
 * **Price:** 300
 
 ### Bait
-* **Internal ID:** (46 << 0)
-* **Texture ID:** 46
+* **Internal/Texture ID:** 46
 * **Price:** 300
 
 ### Rat Poison
-* **Internal ID:** (47 << 0)
-* **Texture ID:** 47
+* **Internal/Texture ID:** 47
 * **Price:** 300
 
 ### Friday Night Pumpkin
-* **Internal ID:** (48 << 0)
-* **Texture ID:** 48
+* **Internal/Texture ID:** 48
 * **Price:** 300
 
 ### Kitchener Leslie's Lady
-* **Internal ID:** (49 << 0)
-* **Texture ID:** 49
+* **Internal/Texture ID:** 49
 * **Price:** 300
 
 ### Bullet Brain
-* **Internal ID:** (50 << 0)
-* **Texture ID:** 50
+* **Internal/Texture ID:** 50
 * **Price:** 200
 
 ### Ammo Recycler
-* **Internal ID:** (51 << 0)
-* **Texture ID:** 51
+* **Internal/Texture ID:** 51
 * **Price:** 200
 
 ### Stockpile
-* **Internal ID:** (52 << 0)
-* **Texture ID:** 52
+* **Internal/Texture ID:** 52
 * **Price:** 300
 
 ### Aura of Ammunition
-* **Internal ID:** (53 << 0)
-* **Texture ID:** 53
+* **Internal/Texture ID:** 53
 * **Price:** 200
 
 ### Lead Gut
-* **Internal ID:** (54 << 0)
-* **Texture ID:** 54
+* **Internal/Texture ID:** 54
 * **Price:** 300
 
 ### Mercury Blob
-* **Internal ID:** (55 << 0)
-* **Texture ID:** 55
+* **Internal/Texture ID:** 55
 * **Price:** 300
 
 ### Medkit
-* **Internal ID:** (56 << 0)
-* **Texture ID:** 56
+* **Internal/Texture ID:** 56
 * **Price:** 500
 
 ### Ambrosia
-* **Internal ID:** (57 << 0)
-* **Texture ID:** 57
+* **Internal/Texture ID:** 57
 * **Price:** 300
 
 ### Trade-in Receipt
-* **Internal ID:** (58 << 0)
-* **Texture ID:** 58
+* **Internal/Texture ID:** 58
 * **Price:** 200
 
 ### Milkbar Lads T-Shirt
-* **Internal ID:** (59 << 0)
-* **Texture ID:** 59
+* **Internal/Texture ID:** 59
 * **Price:** 100
 
 ### Edible Bullets
-* **Internal ID:** (60 << 0)
-* **Texture ID:** 60
+* **Internal/Texture ID:** 60
 * **Price:** 200
 
 ### Gun Nut
-* **Internal ID:** (61 << 0)
-* **Texture ID:** 61
+* **Internal/Texture ID:** 61
 * **Price:** 300
 
-### Revenge Served Cold
-* **Internal ID:** (62 << 0)
-* **Texture ID:** 62
+### Reveng
+* **Internal/Texture ID:** 62
 * **Price:** 200
 
 ### Blacksmith's Anvil
-* **Internal ID:** (63 << 0)
-* **Texture ID:** 63
+* **Internal/Texture ID:** 63
 * **Price:** 300
 
 ### Surprise Confetti
-* **Internal ID:** (64 << 0)
-* **Texture ID:** 64
+* **Internal/Texture ID:** 64
 * **Price:** 300
 
 ### Heart of Steel
-* **Internal ID:** (65 << 0)
-* **Texture ID:** 65
+* **Internal/Texture ID:** 65
 * **Price:** 300
 
 ### Magnifying Glass
-* **Internal ID:** (66 << 0)
-* **Texture ID:** 66
+* **Internal/Texture ID:** 66
 * **Price:** 200
 
 ### Paycheck
-* **Internal ID:** (67 << 0)
-* **Texture ID:** 67
+* **Internal/Texture ID:** 67
 * **Price:** 200
 
 ### Coupon
-* **Internal ID:** (68 << 0)
-* **Texture ID:** 68
+* **Internal/Texture ID:** 68
 * **Price:** 300
 
 ### Fancy Shield
-* **Internal ID:** (69 << 0)
-* **Texture ID:** 69
+* **Internal/Texture ID:** 69
 * **Price:** 300
 
 ### Chocolate Bunny
-* **Internal ID:** (70 << 0)
-* **Texture ID:** 70
+* **Internal/Texture ID:** 70
 * **Price:** 100
 
 ### Caramel Bunny
-* **Internal ID:** (71 << 0)
-* **Texture ID:** 71
+* **Internal/Texture ID:** 71
 * **Price:** 100
 
 ### Marshmallow Bunny
-* **Internal ID:** (72 << 0)
-* **Texture ID:** 72
+* **Internal/Texture ID:** 72
 * **Price:** 100
 
 ### Butterscotch Bunny
-* **Internal ID:** (73 << 0)
-* **Texture ID:** 73
+* **Internal/Texture ID:** 73
 * **Price:** 100
 
 ### Peanut Butter Bunny
-* **Internal ID:** (74 << 0)
-* **Texture ID:** 74
+* **Internal/Texture ID:** 74
 * **Price:** 100
 
 ### Rainbow Bunny
-* **Internal ID:** (75 << 0)
-* **Texture ID:** 75
+* **Internal/Texture ID:** 75
 * **Price:** 300
 
 ### Momma's Cookies
-* **Internal ID:** (76 << 0)
-* **Texture ID:** 76
+* **Internal/Texture ID:** 76
 * **Price:** 200
 
 ### Broken Mirror
-* **Internal ID:** (77 << 0)
-* **Texture ID:** 77
+* **Internal/Texture ID:** 77
 * **Price:** 200
 
 ### Roids
-* **Internal ID:** (78 << 0)
-* **Texture ID:** 78
+* **Internal/Texture ID:** 78
 * **Price:** 300
 
 ### Penetrating Eye
-* **Internal ID:** (79 << 0)
-* **Texture ID:** 79
+* **Internal/Texture ID:** 79
 * **Price:** 200
 
 ### Revengeance
-* **Internal ID:** (80 << 0)
-* **Texture ID:** 80
+* **Internal/Texture ID:** 80
 * **Price:** 200
 
 ### Ace of Spades
-* **Internal ID:** (81 << 0)
-* **Texture ID:** 81
+* **Internal/Texture ID:** 81
 * **Price:** 300
 
 ### Ace of Clubs
-* **Internal ID:** (82 << 0)
-* **Texture ID:** 82
+* **Internal/Texture ID:** 82
 * **Price:** 300
 
 ### Ace of Hearts
-* **Internal ID:** (83 << 0)
-* **Texture ID:** 83
+* **Internal/Texture ID:** 83
 * **Price:** 300
 
 ### Ace of Diamonds
-* **Internal ID:** (84 << 0)
-* **Texture ID:** 84
+* **Internal/Texture ID:** 84
 * **Price:** 300
 
 ### Ace of Aces
-* **Internal ID:** (85 << 0)
-* **Texture ID:** 85
+* **Internal/Texture ID:** 85
 * **Price:** 500
 
 ### Jelly Bean Box
-* **Internal ID:** (86 << 0)
-* **Texture ID:** 86
+* **Internal/Texture ID:** 86
 * **Price:** 200
 
 ### Guardian Angel
-* **Internal ID:** (87 << 0)
-* **Texture ID:** 87
+* **Internal/Texture ID:** 87
 * **Price:** 300
 
 ### Backup
-* **Internal ID:** (88 << 0)
-* **Texture ID:** 88
+* **Internal/Texture ID:** 88
 * **Price:** 500
 
 ### Rubber Boot
-* **Internal ID:** (89 << 0)
-* **Texture ID:** 89
+* **Internal/Texture ID:** 89
 * **Price:** 300
 
 ### Spiked Boot
-* **Internal ID:** (90 << 0)
-* **Texture ID:** 90
+* **Internal/Texture ID:** 90
 * **Price:** 300
 
 ### King's Crown
-* **Internal ID:** (91 << 0)
-* **Texture ID:** 91
+* **Internal/Texture ID:** 91
 * **Price:** 300
 
 ### Queen's Crown
-* **Internal ID:** (92 << 0)
-* **Texture ID:** 92
+* **Internal/Texture ID:** 92
 * **Price:** 300
 
 ### Jester's Cap
-* **Internal ID:** (93 << 0)
-* **Texture ID:** 93
+* **Internal/Texture ID:** 93
 * **Price:** 500
 
 ### Scope
-* **Internal ID:** (94 << 0)
-* **Texture ID:** 94
+* **Internal/Texture ID:** 94
 * **Price:** 200
 
-### Modding Kit 1
-* **Internal ID:** (95 << 0)
-* **Texture ID:** 95
+### Modding Kit #1
+* **Internal/Texture ID:** 95
 * **Price:** 300
 
-### Modding Kit 2
-* **Internal ID:** (96 << 0)
-* **Texture ID:** 96
+### Modding Kit #2
+* **Internal/Texture ID:** 96
 * **Price:** 300
 
 ### Snowglobe
-* **Internal ID:** (97 << 0)
-* **Texture ID:** 97
+* **Internal/Texture ID:** 97
 * **Price:** 300
 
 ### Candy Cane
-* **Internal ID:** (98 << 0)
-* **Texture ID:** 98
+* **Internal/Texture ID:** 98
 * **Price:** 200
 
 ### Peapod
-* **Internal ID:** (99 << 0)
-* **Texture ID:** 99
+* **Internal/Texture ID:** 99
 * **Price:** 200
 
 ### Blood Money
-* **Internal ID:** (100 << 0)
-* **Texture ID:** 100
+* **Internal/Texture ID:** 100
 * **Price:** 200
 
 ### Blood Bullets
-* **Internal ID:** (101 << 0)
-* **Texture ID:** 101
+* **Internal/Texture ID:** 101
 * **Price:** 200
 
 ### Chicken Ramen
-* **Internal ID:** (102 << 0)
-* **Texture ID:** 102
+* **Internal/Texture ID:** 102
 * **Price:** 200
 
 ### Beef Ramen
-* **Internal ID:** (103 << 0)
-* **Texture ID:** 103
+* **Internal/Texture ID:** 103
 * **Price:** 200
 
 ### Pork Ramen
-* **Internal ID:** (104 << 0)
-* **Texture ID:** 104
+* **Internal/Texture ID:** 104
 * **Price:** 200
 
 ### Shrimp Ramen
-* **Internal ID:** (105 << 0)
-* **Texture ID:** 105
+* **Internal/Texture ID:** 105
 * **Price:** 200
 
 ### Porcupine Needle
-* **Internal ID:** (106 << 0)
-* **Texture ID:** 106
+* **Internal/Texture ID:** 106
 * **Price:** 300
 
 ### Wandering Star
-* **Internal ID:** (107 << 0)
-* **Texture ID:** 107
+* **Internal/Texture ID:** 107
 * **Price:** 300
 
 ### Ancient Urn
-* **Internal ID:** (108 << 0)
-* **Texture ID:** 108
+* **Internal/Texture ID:** 108
 * **Price:** 100
 
 ### Christmas Gift
-* **Internal ID:** (109 << 0)
-* **Texture ID:** 109
+* **Internal/Texture ID:** 109
 * **Price:** 300
 
 ### Mr. Moneybags
-* **Internal ID:** (110 << 0)
-* **Texture ID:** 110
+* **Internal/Texture ID:** 110
 * **Price:** 200
 
 ### Signed Bat
-* **Internal ID:** (111 << 0)
-* **Texture ID:** 111
+* **Internal/Texture ID:** 111
 * **Price:** 100
 
 ### Chaos Token
-* **Internal ID:** (112 << 0)
-* **Texture ID:** 112
+* **Internal/Texture ID:** 112
 * **Price:** 500
 
 ### Mitosis
-* **Internal ID:** (113 << 0)
-* **Texture ID:** 113
+* **Internal/Texture ID:** 113
 * **Price:** 200
 
 ### Fake Puke
-* **Internal ID:** (114 << 0)
-* **Texture ID:** 114
+* **Internal/Texture ID:** 114
 * **Price:** 200
 
 ### Rusty Nail
-* **Internal ID:** (115 << 0)
-* **Texture ID:** 115
+* **Internal/Texture ID:** 115
 * **Price:** 200
 
 ### Arrow
-* **Internal ID:** (116 << 0)
-* **Texture ID:** 116
+* **Internal/Texture ID:** 116
 * **Price:** 100
 
 ### Tragedy
-* **Internal ID:** (117 << 0)
-* **Texture ID:** 117
+* **Internal/Texture ID:** 117
 * **Price:** 200
 
 ### Comedy
-* **Internal ID:** (118 << 0)
-* **Texture ID:** 118
+* **Internal/Texture ID:** 118
 * **Price:** 200
 
 ### Salt Shaker
-* **Internal ID:** (119 << 0)
-* **Texture ID:** 119
+* **Internal/Texture ID:** 119
 * **Price:** 300
 
 ### Pepper Shaker
-* **Internal ID:** (120 << 0)
-* **Texture ID:** 120
+* **Internal/Texture ID:** 120
 * **Price:** 300
 
 ### Bandolier
-* **Internal ID:** (121 << 0)
-* **Texture ID:** 121
+* **Internal/Texture ID:** 121
 * **Price:** 300
 
 ### Sandals of Hermes
-* **Internal ID:** (122 << 0)
-* **Texture ID:** 122
+* **Internal/Texture ID:** 122
 * **Price:** 100
 
 ### Sugar?
-* **Internal ID:** (123 << 0)
-* **Texture ID:** 123
+* **Internal/Texture ID:** 123
 * **Price:** 300
 
 ### Holy Aura
-* **Internal ID:** (124 << 0)
-* **Texture ID:** 124
+* **Internal/Texture ID:** 124
 * **Price:** 300
 
 ### Tax Forms
-* **Internal ID:** (125 << 0)
-* **Texture ID:** 125
+* **Internal/Texture ID:** 125
 * **Price:** 300
 
 ### Raging Fire
-* **Internal ID:** (126 << 0)
-* **Texture ID:** 126
+* **Internal/Texture ID:** 126
 * **Price:** 200
 
 ### Unreliable Angel
-* **Internal ID:** (127 << 0)
-* **Texture ID:** 127
+* **Internal/Texture ID:** 127
 * **Price:** 200
 
 ### Big Spender
-* **Internal ID:** (129 << 0)
-* **Texture ID:** 129
+* **Internal/Texture ID:** 129
 * **Price:** 300
 
 ### Magic Carpet
-* **Internal ID:** (128 << 0)
-* **Texture ID:** 128
+* **Internal/Texture ID:** 128
 * **Price:** 300
 
 ### Weird Magazine
-* **Internal ID:** (130 << 0)
-* **Texture ID:** 130
+* **Internal/Texture ID:** 130
 * **Price:** 300
 
 ### Slime
-* **Internal ID:** (131 << 0)
-* **Texture ID:** 131
+* **Internal/Texture ID:** 131
 * **Price:** 300
 
 ### Darts
-* **Internal ID:** (132 << 0)
-* **Texture ID:** 132
+* **Internal/Texture ID:** 132
 * **Price:** 300
 
 ### Breezepods
-* **Internal ID:** (133 << 0)
-* **Texture ID:** 133
+* **Internal/Texture ID:** 133
 * **Price:** 100
 
 ### Fake Poo
-* **Internal ID:** (134 << 0)
-* **Texture ID:** 134
+* **Internal/Texture ID:** 134
 * **Price:** 500
 
 ### Old Reel
-* **Internal ID:** (135 << 0)
-* **Texture ID:** 135
+* **Internal/Texture ID:** 135
 * **Price:** 100
 
 ### Funsticks
-* **Internal ID:** (136 << 0)
-* **Texture ID:** 136
+* **Internal/Texture ID:** 136
 * **Price:** 500
 
 ### Witch-B-Gone
-* **Internal ID:** (137 << 0)
-* **Texture ID:** 137
+* **Internal/Texture ID:** 137
 * **Price:** 300
 
 ### Point Card
-* **Internal ID:** (138 << 0)
-* **Texture ID:** 138
+* **Internal/Texture ID:** 138
 * **Price:** 300
 
 ### BTGO
-* **Internal ID:** (139 << 0)
-* **Texture ID:** 139
+* **Internal/Texture ID:** 139
 * **Price:** 300
 
 ### Duplicator
-* **Internal ID:** (140 << 0)
-* **Texture ID:** 140
+* **Internal/Texture ID:** 140
 * **Price:** 500
 
 ### Bigger Bullets
-* **Internal ID:** (141 << 0)
-* **Texture ID:** 141
+* **Internal/Texture ID:** 141
 * **Price:** 100
 
 ### X Marks the Spot
-* **Internal ID:** (142 << 0)
-* **Texture ID:** 142
+* **Internal/Texture ID:** 142
 * **Price:** 100
 
 ### Compass
-* **Internal ID:** (143 << 0)
-* **Texture ID:** 143
+* **Internal/Texture ID:** 143
 * **Price:** 100
 
 ### Chrysus Medallion
-* **Internal ID:** (144 << 0)
-* **Texture ID:** 144
+* **Internal/Texture ID:** 144
 * **Price:** 500
 
 ### Glass Eye
-* **Internal ID:** (145 << 0)
-* **Texture ID:** 145
+* **Internal/Texture ID:** 145
 * **Price:** 300
 
 ### Destructive Aura
-* **Internal ID:** (146 << 0)
-* **Texture ID:** 146
+* **Internal/Texture ID:** 146
 * **Price:** 300
 
 ### Dumbbell
-* **Internal ID:** (147 << 0)
-* **Texture ID:** 147
+* **Internal/Texture ID:** 147
 * **Price:** 200
 
 ### Bloodthirst
-* **Internal ID:** (148 << 0)
-* **Texture ID:** 148
+* **Internal/Texture ID:** 148
 * **Price:** 500
 
 ### Glory Box
-* **Internal ID:** (149 << 0)
-* **Texture ID:** 149
+* **Internal/Texture ID:** 149
 * **Price:** 500
 
 ### Power Bottle
-* **Internal ID:** (150 << 0)
-* **Texture ID:** 150
+* **Internal/Texture ID:** 150
 * **Price:** 200
 
 ### UFO
-* **Internal ID:** (151 << 0)
-* **Texture ID:** 151
+* **Internal/Texture ID:** 151
 * **Price:** 300
 
 ### Super Glue
-* **Internal ID:** (152 << 0)
-* **Texture ID:** 152
+* **Internal/Texture ID:** 152
 * **Price:** 500
 
 ### Holster
-* **Internal ID:** (153 << 0)
-* **Texture ID:** 153
+* **Internal/Texture ID:** 153
 * **Price:** 500
 
 ### Buzzy
-* **Internal ID:** (154 << 0)
-* **Texture ID:** 154
+* **Internal/Texture ID:** 154
 * **Price:** 300
 
 ### Busted Microwave
-* **Internal ID:** (155 << 0)
-* **Texture ID:** 155
+* **Internal/Texture ID:** 155
 * **Price:** 200
 
 ### Rocket Shells
-* **Internal ID:** (156 << 0)
-* **Texture ID:** 156
+* **Internal/Texture ID:** 156
 * **Price:** 200
 
 ### Rusty Gun
-* **Internal ID:** (157 << 0)
-* **Texture ID:** 157
+* **Internal/Texture ID:** 157
 * **Price:** 500
 
 ### Rusty Key
-* **Internal ID:** (158 << 0)
-* **Texture ID:** 158
+* **Internal/Texture ID:** 158
 * **Price:** 500
 
 ### Dead Eye
-* **Internal ID:** (159 << 0)
-* **Texture ID:** 159
+* **Internal/Texture ID:** 159
 * **Price:** 300
 
 ### Drone Buddy
-* **Internal ID:** (160 << 0)
-* **Texture ID:** 160
+* **Internal/Texture ID:** 160
 * **Price:** 300
 
 ### Satellite Strike
-* **Internal ID:** (161 << 0)
-* **Texture ID:** 161
+* **Internal/Texture ID:** 161
 * **Price:** 300
 
 ### Super Finger!
-* **Internal ID:** (162 << 0)
-* **Texture ID:** 162
+* **Internal/Texture ID:** 162
 * **Price:** 300
 
 ### Second Chance?
-* **Internal ID:** (163 << 0)
-* **Texture ID:** 163
+* **Internal/Texture ID:** 163
 * **Price:** 500
 
 ### X-Ray
-* **Internal ID:** (164 << 0)
-* **Texture ID:** 164
+* **Internal/Texture ID:** 164
 * **Price:** 500
 
 ### Glow Sticks
-* **Internal ID:** (165 << 0)
-* **Texture ID:** 165
+* **Internal/Texture ID:** 165
 * **Price:** 200
 
 ### Flashbangs
-* **Internal ID:** (166 << 0)
-* **Texture ID:** 166
+* **Internal/Texture ID:** 166
 * **Price:** 200
 
 ### Pocket Launcher
-* **Internal ID:** (167 << 0)
-* **Texture ID:** 167
+* **Internal/Texture ID:** 167
 * **Price:** 200
 
 ### Mutagen
-* **Internal ID:** (168 << 0)
-* **Texture ID:** 168
+* **Internal/Texture ID:** 168
 * **Price:** 200
 
 ### Rotten Melon
-* **Internal ID:** (169 << 0)
-* **Texture ID:** 169
+* **Internal/Texture ID:** 169
 * **Price:** 200
 
 ### error
-* **Internal ID:** (170 << 0)
-* **Texture ID:** 170
+* **Internal/Texture ID:** 170
 * **Price:** 200
 
 ### Sorcery for Dummies
-* **Internal ID:** (171 << 0)
-* **Texture ID:** 171
+* **Internal/Texture ID:** 171
 * **Price:** 500
 
 ### Tiny Wallet
-* **Internal ID:** (172 << 0)
-* **Texture ID:** 172
+* **Internal/Texture ID:** 172
 * **Price:** 200
 
 ### Globe
-* **Internal ID:** (173 << 0)
-* **Texture ID:** 173
+* **Internal/Texture ID:** 173
 * **Price:** 300
 
 ### IED
-* **Internal ID:** (174 << 0)
-* **Texture ID:** 174
+* **Internal/Texture ID:** 174
 * **Price:** 100
 
 ### Eviction Notice
-* **Internal ID:** (175 << 0)
-* **Texture ID:** 175
+* **Internal/Texture ID:** 175
 * **Price:** 300
 
 ### Au
-* **Internal ID:** (176 << 0)
-* **Texture ID:** 176
+* **Internal/Texture ID:** 176
 * **Price:** 300
 
 ### Shiny Pocket Watch
-* **Internal ID:** (177 << 0)
-* **Texture ID:** 177
+* **Internal/Texture ID:** 177
 * **Price:** 200
 
 ### Eggy
-* **Internal ID:** (178 << 0)
-* **Texture ID:** 178
+* **Internal/Texture ID:** 178
 * **Price:** 200
 
 ### Handsaw
-* **Internal ID:** (179 << 0)
-* **Texture ID:** 179
+* **Internal/Texture ID:** 179
 * **Price:** 300
 
 ### Silver Soul
-* **Internal ID:** (180 << 0)
-* **Texture ID:** 180
+* **Internal/Texture ID:** 180
 * **Price:** 100
 
 ### Baby Chunks
-* **Internal ID:** (181 << 0)
-* **Texture ID:** 181
+* **Internal/Texture ID:** 181
 * **Price:** 300
 
 ### Heatseeker
-* **Internal ID:** (182 << 0)
-* **Texture ID:** 182
+* **Internal/Texture ID:** 182
 * **Price:** 200
 
 ### Dummy
-* **Internal ID:** (183 << 0)
-* **Texture ID:** 183
+* **Internal/Texture ID:** 183
 * **Price:** 200
 
 ### Item Refresher
-* **Internal ID:** (184 << 0)
-* **Texture ID:** 184
+* **Internal/Texture ID:** 184
 * **Price:** 300
 
 ### Weapon Refresher
-* **Internal ID:** (185 << 0)
-* **Texture ID:** 185
+* **Internal/Texture ID:** 185
 * **Price:** 300
 
 ### Insurance Card
-* **Internal ID:** (186 << 0)
-* **Texture ID:** 186
+* **Internal/Texture ID:** 186
 * **Price:** 100
 
 ### Yellow Fedora
-* **Internal ID:** (187 << 0)
-* **Texture ID:** 187
+* **Internal/Texture ID:** 187
 * **Price:** 100
 
 ### VIP Pass
-* **Internal ID:** (188 << 0)
-* **Texture ID:** 188
+* **Internal/Texture ID:** 188
 * **Price:** 500
 
 ### Lucky Dice
-* **Internal ID:** (189 << 0)
-* **Texture ID:** 189
+* **Internal/Texture ID:** 189
 * **Price:** 300
 
 ### Private Eye
-* **Internal ID:** (190 << 0)
-* **Texture ID:** 190
+* **Internal/Texture ID:** 190
 * **Price:** 500
 
 ### Purple Umbrella
-* **Internal ID:** (191 << 0)
-* **Texture ID:** 191
+* **Internal/Texture ID:** 191
 * **Price:** 300
 
 ### Monster Snacks
-* **Internal ID:** (192 << 0)
-* **Texture ID:** 192
+* **Internal/Texture ID:** 192
 * **Price:** 300
 
 ### Forever Flame
-* **Internal ID:** (193 << 0)
-* **Texture ID:** 193
+* **Internal/Texture ID:** 193
 * **Price:** 500
 
 ### Ultra Hot Pepper
-* **Internal ID:** (194 << 0)
-* **Texture ID:** 194
+* **Internal/Texture ID:** 194
 * **Price:** 200
 
 ### Tasty Treat
-* **Internal ID:** (195 << 0)
-* **Texture ID:** 195
+* **Internal/Texture ID:** 195
 * **Price:** 200
 
 ### Combustophile
-* **Internal ID:** (196 << 0)
-* **Texture ID:** 196
+* **Internal/Texture ID:** 196
 * **Price:** 200
 
 ### Toxic Barrel
-* **Internal ID:** (197 << 0)
-* **Texture ID:** 197
+* **Internal/Texture ID:** 197
 * **Price:** 200
 
 ### Gas Mask
-* **Internal ID:** (198 << 0)
-* **Texture ID:** 198
+* **Internal/Texture ID:** 198
 * **Price:** 300
 
 ### Hourglass
-* **Internal ID:** (199 << 0)
-* **Texture ID:** 199
+* **Internal/Texture ID:** 199
 * **Price:** 100
 
 ### Stethoscope
-* **Internal ID:** (200 << 0)
-* **Texture ID:** 200
+* **Internal/Texture ID:** 200
 * **Price:** 300
 
 ### Big Heart
-* **Internal ID:** (201 << 0)
-* **Texture ID:** 201
+* **Internal/Texture ID:** 201
 * **Price:** 200
 
 ### Brass Knuckle
-* **Internal ID:** (202 << 0)
-* **Texture ID:** 202
+* **Internal/Texture ID:** 202
 * **Price:** 200
 
 ### Party Pinata
-* **Internal ID:** (203 << 0)
-* **Texture ID:** 203
+* **Internal/Texture ID:** 203
 * **Price:** 500
 
 ### Rotten Nanner
-* **Internal ID:** (204 << 0)
-* **Texture ID:** 204
-* **Price:** 10000 (Never Sells)
+* **Internal/Texture ID:** 204
+* **Price:** 10000 (Can't be sold)
 
 ### Funky Syringe
-* **Internal ID:** (205 << 0)
-* **Texture ID:** 205
-* **Price:** 10000 (Never Sells)
+* **Internal/Texture ID:** 205
+* **Price:** 10000 (Can't be sold)
 
 ### Gold Kernel
-* **Internal ID:** (206 << 0)
-* **Texture ID:** 206
-* **Price:** 10000 (Never Sells)
+* **Internal/Texture ID:** 206
+* **Price:** 10000 (Can't be sold)
 
 ### Dead Rat
-* **Internal ID:** (207 << 0)
-* **Texture ID:** 207
-* **Price:** 10000 (Never Sells)
+* **Internal/Texture ID:** 207
+* **Price:** 10000 (Can't be sold)
 
 ### Smashed Glass
-* **Internal ID:** (208 << 0)
-* **Texture ID:** 208
-* **Price:** 10000 (Never Sells)
+* **Internal/Texture ID:** 208
+* **Price:** 10000 (Can't be sold)
 
 ### Flies
-* **Internal ID:** (209 << 0)
-* **Texture ID:** 209
-* **Price:** 10000 (Never Sells)
+* **Internal/Texture ID:** 209
+* **Price:** 10000 (Can't be sold)
 
 ### Toilet Paper
-* **Internal ID:** (210 << 0)
-* **Texture ID:** 210
+* **Internal/Texture ID:** 210
 * **Price:** 100
 
 ### Victory Remains
-* **Internal ID:** (211 << 0)
-* **Texture ID:** 211
+* **Internal/Texture ID:** 211
 * **Price:** 200
 
 ### Lead
-* **Internal ID:** (212 << 0)
-* **Texture ID:** 212
+* **Internal/Texture ID:** 212
 * **Price:** 200
 
 ### Smiley Pot
-* **Internal ID:** (213 << 0)
-* **Texture ID:** 213
+* **Internal/Texture ID:** 213
 * **Price:** 200
 
 ### The Needle
-* **Internal ID:** (214 << 0)
-* **Texture ID:** 214
+* **Internal/Texture ID:** 214
 * **Price:** 100
 
 ### Leech Pact
-* **Internal ID:** (215 << 0)
-* **Texture ID:** 215
+* **Internal/Texture ID:** 215
 * **Price:** 300
 
 ### The Diaper
-* **Internal ID:** (216 << 0)
-* **Texture ID:** 216
+* **Internal/Texture ID:** 216
 * **Price:** 200
 
 ### Wet Wipes
-* **Internal ID:** (217 << 0)
-* **Texture ID:** 217
+* **Internal/Texture ID:** 217
 * **Price:** 200
 
 ### Elevator Button
-* **Internal ID:** (218 << 0)
-* **Texture ID:** 218
+* **Internal/Texture ID:** 218
 * **Price:** 500
 
 ### The Vault
-* **Internal ID:** (219 << 0)
-* **Texture ID:** 219
+* **Internal/Texture ID:** 219
 * **Price:** 100
 
 ### Fuzzy Dice
-* **Internal ID:** (220 << 0)
-* **Texture ID:** 220
+* **Internal/Texture ID:** 220
 * **Price:** 200
 
 ### Get Dizzy
-* **Internal ID:** (221 << 0)
-* **Texture ID:** 221
+* **Internal/Texture ID:** 221
 * **Price:** 100
 
 ### Robot Head
-* **Internal ID:** (222 << 0)
-* **Texture ID:** 222
+* **Internal/Texture ID:** 222
 * **Price:** 300
 
 ### Gully
-* **Internal ID:** (223 << 0)
-* **Texture ID:** 223
+* **Internal/Texture ID:** 223
 * **Price:** 300
 
 ### Curve Ball
-* **Internal ID:** (224 << 0)
-* **Texture ID:** 224
+* **Internal/Texture ID:** 224
 * **Price:** 100
 
 ### Kevlar Backpack
-* **Internal ID:** (225 << 0)
-* **Texture ID:** 225
+* **Internal/Texture ID:** 225
 * **Price:** 300
 
 ### Purple Baby
-* **Internal ID:** (226 << 0)
-* **Texture ID:** 226
-* **Price:** 200
-
-### Trigger Finger
-* **Internal ID:** (227 << 0)
-* **Texture ID:** 227
+* **Internal/Texture ID:** 226
 * **Price:** 200
 
 ### Sudden Death
-* **Internal ID:** (228 << 0)
-* **Texture ID:** 228
+* **Internal/Texture ID:** 228
 * **Price:** 300
 
-### Calendar
-* **Internal ID:** (229 << 0)
-* **Texture ID:** 229
+### Trigger Finger
+* **Internal/Texture ID:** 227
 * **Price:** 200
+
+### Calendar
+* **Internal/Texture ID:** 229
+* **Price:** 200
+
+### Sleeping Pills
+* **Internal/Texture ID:** 230
+* **Price:** 100
+
+### Stoic Bust
+* **Internal/Texture ID:** 231
+* **Price:** 200
+
+### Bullet Time
+* **Internal/Texture ID:** 232
+* **Price:** 200
+
+### Jar Brain
+* **Internal/Texture ID:** 233
+* **Price:** 300
+
+### Severed Toe
+* **Internal/Texture ID:** 234
+* **Price:** 200
+
+### Brittle Spine
+* **Internal/Texture ID:** 235
+* **Price:** 200
+
+### Loplop
+* **Internal/Texture ID:** 236
+* **Price:** 100
+
+### Anointing Oil
+* **Internal/Texture ID:** 237
+* **Price:** 300
+
+### Rocket Boots
+* **Internal/Texture ID:** 238
+* **Price:** 200
+
+### Mosquito
+* **Internal/Texture ID:** 239
+* **Price:** 300
+
+### Deadly Spores
+* **Internal/Texture ID:** 240
+* **Price:** 200
+
+### Divine Armor
+* **Internal/Texture ID:** 241
+* **Price:** 100
+
+### Game Breaker
+* **Internal/Texture ID:** 242
+* **Price:** 300
+
+### Hellfire
+* **Internal/Texture ID:** 243
+* **Price:** 100
+
+### Fish Tank
+* **Internal/Texture ID:** 244
+* **Price:** 100
+
+### Blindfold
+* **Internal/Texture ID:** 245
+* **Price:** 100
+
+### Photo of a Boy
+* **Internal/Texture ID:** 246
+* **Price:** 200
+
+### Hand Mirror
+* **Internal/Texture ID:** 247
+* **Price:** 200
+
+### Chicken Hat
+* **Internal/Texture ID:** 248
+* **Price:** 200
+
+### Nail
+* **Internal/Texture ID:** 249
+* **Price:** 300
+
+### Cold Heart
+* **Internal/Texture ID:** 250
+* **Price:** 200
+
+### Balloon
+* **Internal/Texture ID:** 251
+* **Price:** 200
+
+### Basement Key
+* **Internal/Texture ID:** 252
+* **Price:** 500
+
+### Hot Sauce
+* **Internal/Texture ID:** 253
+* **Price:** 200
+
+### Magic Map
+* **Internal/Texture ID:** 254
+* **Price:** 100
+
+### Li'l Piggy
+* **Internal/Texture ID:** 255
+* **Price:** 100
+
+### Green Mold
+* **Internal/Texture ID:** 256
+* **Price:** 500
+
+### Bag of Wind
+* **Internal/Texture ID:** 257
+* **Price:** 100
+
+### Haunted Bracelet
+* **Internal/Texture ID:** 258
+* **Price:** 100
+
+### Living Bullet
+* **Internal/Texture ID:** 259
+* **Price:** 100
+
+### Detonator
+* **Internal/Texture ID:** 260
+* **Price:** 200
+
+### Soul Slots
+* **Internal/Texture ID:** 261
+* **Price:** 100
+
+### Cardboard Box
+* **Internal/Texture ID:** 262
+* **Price:** 200
+
+### Wrist Watch
+* **Internal/Texture ID:** 263
+* **Price:** 200
+
+### Valentines Chocolates
+* **Internal/Texture ID:** 264
+* **Price:** 100
+
+### Pop Can
+* **Internal/Texture ID:** 265
+* **Price:** 100
+
+### Spent Casing
+* **Internal/Texture ID:** 266
+* **Price:** 100
+
+### White Pearl
+* **Internal/Texture ID:** 267
+* **Price:** 200
+
+### Broken Stool
+* **Internal/Texture ID:** 268
+* **Price:** 300
+
+### Glowing Bone
+* **Internal/Texture ID:** 269
+* **Price:** 200
+
+### Sulfur
+* **Internal/Texture ID:** 270
+* **Price:** 200
+
+### Pricey Necklace
+* **Internal/Texture ID:** 271
+* **Price:** 300
+
+### Horseshoe
+* **Internal/Texture ID:** 272
+* **Price:** 100
+
+### Quartz Chunk
+* **Internal/Texture ID:** 273
+* **Price:** 200
+
+### Someone's Nose
+* **Internal/Texture ID:** 274
+* **Price:** 200
+
+### Toy Helicopter
+* **Internal/Texture ID:** 275
+* **Price:** 100
+
+### Sponge Cake
+* **Internal/Texture ID:** 276
+* **Price:** 300
+
+### Ice Box
+* **Internal/Texture ID:** 277
+* **Price:** 100
+
+### Spray Bottle
+* **Internal/Texture ID:** 278
+* **Price:** 100
+
+### Essence of Greed
+* **Internal/Texture ID:** 279
+* **Price:** 200
+
+### Essence of Gluttony
+* **Internal/Texture ID:** 280
+* **Price:** 200
+
+### Morton's Fork
+* **Internal/Texture ID:** 281
+* **Price:** 100
+
+### Aporia
+* **Internal/Texture ID:** 282
+* **Price:** 100
+
+### Useless Hand
+* **Internal/Texture ID:** 283
+* **Price:** 1
+
+### Useless Ear
+* **Internal/Texture ID:** 285
+* **Price:** 1
+
+### Useless Eye
+* **Internal/Texture ID:** 284
+* **Price:** 1
+
+### Two-Leaf Clover
+* **Internal/Texture ID:** 286
+* **Price:** 300
+
+### Toy Chest #1
+* **Internal/Texture ID:** 287
+* **Price:** 300
+
+### Toy Chest #2
+* **Internal/Texture ID:** 288
+* **Price:** 300
+
+### Jules's Choker
+* **Internal/Texture ID:** 289
+* **Price:** 200
+
+### Jeff's Beard
+* **Internal/Texture ID:** 290
+* **Price:** 200
+
+### Cordelia's Hat
+* **Internal/Texture ID:** 291
+* **Price:** 200
+
+### Digby's Cap
+* **Internal/Texture ID:** 292
+* **Price:** 200
+
+### Mumba's Skeleton
+* **Internal/Texture ID:** 293
+* **Price:** 200
+
+### Lydia's Tie
+* **Internal/Texture ID:** 294
+* **Price:** 200
+
+### Luis's Mustache
+* **Internal/Texture ID:** 295
+* **Price:** 200
+
+### Fuji's Mask
+* **Internal/Texture ID:** 296
+* **Price:** 500
+
+### BOSS's Eyepatch
+* **Internal/Texture ID:** 297
+* **Price:** 200
+
+### Axel's Sunglasses
+* **Internal/Texture ID:** 298
+* **Price:** 200
+
+### The End
+* **Internal/Texture ID:** 299
+* **Price:** 100
