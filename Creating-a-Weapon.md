@@ -54,7 +54,7 @@ ____________
 <br> ![image](https://github.com/ShadowMario/DeadEstate-ModStuff/assets/44785097/0cf700e2-8182-499d-9ad3-93f18020ce97)
 <br> After that implement the Codes to your Game Object by drag-and-dropping: 
 <br> ![image](https://github.com/ShadowMario/DeadEstate-ModStuff/assets/44785097/df25da27-fd5d-4dd4-96aa-272ac367580b)
-6. Open code `gml_GlobalScript_scrWeapons` and add your weapon to the list, [check this page to understand how to use `createWeapon`](https://github.com/ShadowMario/DeadEstate-ModStuff/wiki/Weapons-Data#createweapon-function), and unless you want to replace an existing weapon, make your custom weapon use 119 or more on value `number` (1st argument).
+6. Open code `gml_GlobalScript_scrWeapons` and add your weapon to the list, [check this page to understand how to use `createWeapon`](https://github.com/ShadowMario/DeadEstate-ModStuff/wiki/Weapons-Data#createweapon-function), and unless you want to replace an existing weapon, make your custom weapon use 150 or more on value `number` (1st argument).
 
 I highly suggest you to copy-and-paste code from other weapons and THEN edit it.
 
