@@ -72,6 +72,6 @@ This is how my model looks in-game by the way!
 ![image](https://github.com/ShadowMario/DeadEstate-ModStuff/assets/44785097/d04d750d-82db-4b1b-9c37-c433a1208d86)
 
 ____________
-# "My Weapon is weirdly offset!"
-
-There's not much to do about this other than increasing canvas size on MagicaVoxel (Adding empty space to your model)
+# FAQ
+### Q: "My Weapon is weirdly offset!"
+A: On your weapon's PreCreate code, add `offsetFromPlayer = <number here>;`, this will allow you to make the weapon stay closer/farther from your character.
