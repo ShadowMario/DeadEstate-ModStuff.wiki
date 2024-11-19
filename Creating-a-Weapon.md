@@ -33,7 +33,7 @@ Once saved, you have to keep in mind these numbers up there, as we're gonna use 
 
 Then open a terminal/command prompt inside vox2png folder and run `./vox2png input.vox output.png`
 
-Open [my fork of UndertaleModTool](https://github.com/ShadowMario/UndertaleModTool-DE) on data.win, then open `Scripts > Dead Estate - Weapon Scripts > PNGtoWeaponSprites.csx` and select your output.png file.
+Assuming you installed my Scripts, open `Scripts > Dead Estate > Weapon Scripts > PNGtoWeaponSprites.csx` and select your output.png file.
 
 ![image](https://github.com/ShadowMario/DeadEstate-ModStuff/assets/44785097/f273c4eb-ce40-4bb1-8670-68a9d5a5cbc1)
 
