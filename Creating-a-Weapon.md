@@ -3,7 +3,7 @@ This page is a WIP, it's not complete
 # Requirements
 **For the model:**
 * [MagicaVoxel](https://github.com/ephtracy/ephtracy.github.io/releases/download/0.99.7/MagicaVoxel-0.99.7.1-win64.zip)
-* [vox2png]() - Download the .zip file and extract it somewhere
+* [vox2png](https://github.com/jemisa/vox2png) - Download the .zip file and extract it somewhere
 * [Codeblocks](https://www.fosshub.com/Code-Blocks.html?dwl=codeblocks-20.03mingw-setup.exe) (Download "including compiler") or any other GCC Compiler
 
 ____________
