@@ -3,8 +3,7 @@ This page is a WIP, it's not complete
 # Requirements
 **For the model:**
 * [MagicaVoxel](https://github.com/ephtracy/ephtracy.github.io/releases/download/0.99.7/MagicaVoxel-0.99.7.1-win64.zip)
-* [vox2png](https://github.com/jemisa/vox2png) - Download the .zip file and extract it somewhere
-* [Codeblocks](https://www.fosshub.com/Code-Blocks.html?dwl=codeblocks-20.03mingw-setup.exe) (Download "including compiler") or any other GCC Compiler
+* [vox2png](https://github.com/ShadowMario/DeadEstate-ModStuff/blob/main/vox2png.exe)
 
 ____________
 # Understanding how the weapon model works
@@ -33,7 +32,7 @@ Once saved, you have to keep in mind these numbers up there, as we're gonna use 
 
 Then open a terminal/command prompt inside vox2png folder and run `./vox2png input.vox output.png`
 
-Assuming you installed my Scripts, open `Scripts > Dead Estate > Weapon Scripts > PNGtoWeaponSprites.csx` and select your output.png file.
+Assuming you installed my Scripts, open `Scripts > Dead Estate Scripts > Weapon Scripts > PNGtoWeaponSprites.csx` and select your output.png file.
 
 ![image](https://github.com/ShadowMario/DeadEstate-ModStuff/assets/44785097/f273c4eb-ce40-4bb1-8670-68a9d5a5cbc1)
 
@@ -47,23 +46,24 @@ ____________
 ![image](https://github.com/ShadowMario/DeadEstate-ModStuff/assets/44785097/e5dbae0d-dee5-4248-ba64-7de0c6e50b49)
 
 1. Create the Game Object.
-2. Drag and drop into `Sprite`, the sprite created using my Script (Found inside `Sprites` group).
-3. Check the `Persistent` box.
+2. Drag and drop into `Sprite`, the sprite created using my Script (Found inside UTMT's `Sprites` tab).
+3. Check the `Persistent` checkbox.
 4. Drag and drop into `Parent`, the Game Object parent for your weapon, this can be either the `gun` game object or another existing weapon Game object (ex: `oChunksArm`, `handGun`, etc.), if you want to use another weapon as a base for your custom weapon.
 5. You will most likely want to create atleast `PreCreate` and `Create` Codes for your weapon:
 <br> ![image](https://github.com/ShadowMario/DeadEstate-ModStuff/assets/44785097/0cf700e2-8182-499d-9ad3-93f18020ce97)
 <br> After that implement the Codes to your Game Object by drag-and-dropping: 
 <br> ![image](https://github.com/ShadowMario/DeadEstate-ModStuff/assets/44785097/df25da27-fd5d-4dd4-96aa-272ac367580b)
 6. Open code `gml_GlobalScript_scrWeapons` and add your weapon to the list, [check this page to understand how to use `createWeapon`](https://github.com/ShadowMario/DeadEstate-ModStuff/wiki/Weapons-Data#createweapon-function), and unless you want to replace an existing weapon, make your custom weapon use 150 or more on value `number` (1st argument).
+<br><img width="60%" src="https://github.com/user-attachments/assets/79b8279b-f82f-4b43-86fc-fe0c65b936ef">
 
 I highly suggest you to copy-and-paste code from other weapons and THEN edit it.
 
 ____________
 # In-Game Testing
 
-The easiest way I could find to test a Weapon so far, is to simply change Jeff's default weapon with all curses disabled.
+The easiest way I could find to test a Weapon so far, is to simply change Jules' default weapon with all curses disabled.
 
-Open Code `gml_Object_trucker_PreCreate_0`, then just change `defaultGun` value to whatever is your Weapon's Game Object name, UndertaleModTool will automatically change to its ID.
+Open Code `gml_Object_jules_PreCreate_0`, and add `defaultGun = <your weapon object name here>;` at the end of the code.
 
 ![image](https://github.com/ShadowMario/DeadEstate-ModStuff/assets/44785097/8400caf9-2794-4ea1-8d54-d51de1ea66b8)
 
