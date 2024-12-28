@@ -7,6 +7,6 @@ Tutorials:
 * Custom Items
 * New Costumes
 
-Documentations:
+Documentation:
 * [List of Weapon IDs, their Name, Object Name, Object Type and Shop Price, details of `createWeapon` function](https://github.com/ShadowMario/DeadEstate-ModStuff/wiki/Weapons-Data)
 * [List of Item IDs, their Texture IDs, Names and Shop Price, details of `createItem` function](https://github.com/ShadowMario/DeadEstate-ModStuff/wiki/Items-Data)
