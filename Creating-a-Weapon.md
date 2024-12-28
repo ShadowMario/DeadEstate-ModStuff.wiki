@@ -38,22 +38,18 @@ Assuming you installed my Scripts, open `Scripts > Dead Estate Scripts > Weapon 
 
 On the first window opened, set it to the numbers I told you to keep in mind.
 
-After that give your Weapon model/sprite a name and voi-la!! Half-way done.
+After that give you have to insert a Name for the Custom Weapon's Sprite and Game Object, consecutively, and voi-la!! Half-way done.
 
 ____________
 # Creating the Game Object
 
-![image](https://github.com/ShadowMario/DeadEstate-ModStuff/assets/44785097/e5dbae0d-dee5-4248-ba64-7de0c6e50b49)
-
-1. Create the Game Object.
-2. Drag and drop into `Sprite`, the sprite created using my Script (Found inside UTMT's `Sprites` tab).
-3. Check the `Persistent` checkbox.
-4. Drag and drop into `Parent`, the Game Object parent for your weapon, this can be either the `gun` game object or another existing weapon Game object (ex: `oChunksArm`, `handGun`, etc.), if you want to use another weapon as a base for your custom weapon.
-5. You will most likely want to create atleast `PreCreate` and `Create` Codes for your weapon:
+![image](https://github.com/user-attachments/assets/8125ad19-17c4-4114-a37c-415fd39cc9d3)
+1. (Optional) The `Parent` box is the base weapon for your custom weapon, by default it uses `gun`, which is a generic handgun with no special attributes. If for example, you want to use a `sword` as base, search for `sword` and drag & drop it into the `Parent` box of your custom weapon.
+2. You will most likely want to create atleast `PreCreate` and `Create` Codes for your weapon:
 <br> ![image](https://github.com/ShadowMario/DeadEstate-ModStuff/assets/44785097/0cf700e2-8182-499d-9ad3-93f18020ce97)
 <br> After that implement the Codes to your Game Object by drag-and-dropping: 
 <br> ![image](https://github.com/ShadowMario/DeadEstate-ModStuff/assets/44785097/df25da27-fd5d-4dd4-96aa-272ac367580b)
-6. Open code `gml_GlobalScript_scrWeapons` and add your weapon to the list, [check this page to understand how to use `createWeapon`](https://github.com/ShadowMario/DeadEstate-ModStuff/wiki/Weapons-Data#createweapon-function), and unless you want to replace an existing weapon, make your custom weapon use 150 or more on value `number` (1st argument).
+3. Open code `gml_GlobalScript_scrWeapons` and add your weapon to the list, [check this page to understand how to use `createWeapon`](https://github.com/ShadowMario/DeadEstate-ModStuff/wiki/Weapons-Data#createweapon-function), and unless you want to replace an existing weapon, make your custom weapon use 150 or more on value `number` (1st argument).
 <br><img width="60%" src="https://github.com/user-attachments/assets/79b8279b-f82f-4b43-86fc-fe0c65b936ef">
 
 I highly suggest you to copy-and-paste code from other weapons and THEN edit it.
